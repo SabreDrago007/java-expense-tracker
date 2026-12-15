@@ -36,7 +36,7 @@ java -jar target/expense-tracker-1.0.0.jar summary
 java -jar target/expense-tracker-1.0.0.jar summary 2026-12
 ```
 
-Transactions are written to `data/transactions.csv` under the current working directory. The file is excluded from Git so personal financial information is not committed. Use two decimal places for amounts and ISO date formats (`YYYY-MM-DD`, `YYYY-MM`).
+Transactions are written to `data/transactions.csv` under the current working directory. The file is excluded from Git so personal financial information is not committed. Amounts may have up to two decimal places; dates use ISO formats (`YYYY-MM-DD`, `YYYY-MM`).
 
 ## Implementation
 
